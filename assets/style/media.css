@@ -1,0 +1,51 @@
+@media (max-width: 576px) {
+    header
+    {
+        height: fit-content;
+        padding-bottom: 1rem;
+        padding-top: 5rem;
+    }
+    h1{
+        font-size: 3.125rem !important;
+    }
+    .pra-header
+    {
+        font-size: larger !important;
+    }
+    .my-header-section
+    {
+        box-sizing: content-box;
+    }
+
+}
+
+@media (min-width: 767px) {
+    header
+    {
+        height: fit-content;
+        padding-bottom: 1rem;
+        padding-top: 5rem;
+    }
+    h1{
+        font-size: 3.125rem !important;
+    }
+    .pra-header
+    {
+        font-size: larger !important;
+    }
+    .my-header-section
+    {
+        box-sizing: content-box;
+    }
+}
+
+@media (min-width: 992px) {
+
+}
+
+@media (min-width: 1200px) {
+
+}
+
+@media (min-width: 1400px) {
+}
